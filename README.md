@@ -1,0 +1,1 @@
+# it365g8_soletario_miniproject
